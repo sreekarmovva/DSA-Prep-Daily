@@ -49,3 +49,6 @@ from math import *
 #print(sqrt(49))
 
 #GET INPUT FROM USER
+#name = input("Enter your name: ")
+#age = input("Enter your age:")
+#print("My name is " + name + "!" + "and I am " + age + " years old!")
