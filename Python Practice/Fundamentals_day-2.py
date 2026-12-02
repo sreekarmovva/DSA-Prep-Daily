@@ -89,3 +89,22 @@ from math import *
     #    print(str(num3) +" is greater")     
 
 #comparision(4,6,1)           
+
+
+#Dictionary (Key and value pairs)
+
+#months = {"Jan":"January", "Feb":"February", "Mar": "March","Apr": "April","May":"May","Jun":"June","Jul":"July","Aug":"August"} 
+
+#print(months)
+#print(months["Jan"])
+#print(months.get("Mar"))
+
+# While loops
+
+#i = 1
+#while i <=10:
+#    print(i)
+#    i=i+1
+#print("Done with the loop")
+
+# For loops
