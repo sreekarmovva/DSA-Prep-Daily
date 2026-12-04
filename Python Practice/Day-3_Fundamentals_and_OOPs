@@ -41,7 +41,7 @@ friends = ["Jim","Karen","Kevin"]
 #   break
 
 #Try/Except 
-
+'''
 try:    
     value = 10/0
     number = int(input("Enter a number: "))
@@ -51,10 +51,21 @@ except ZeroDivisionError as err:
 except ValueError:
     print("Invalid error") 
 
-
+'''
 #  Reading files
-   
-Employee_file = open("sample_info.txt", "r")
-print(Employee_file.readable())
-Employee_file.close()
 
+#Employee_file = open("Python Practice/sample_info.txt", "r")
+#print(Employee_file.readable())
+#print(Employee_file.read())
+#print(Employee_file.readline())
+#print(Employee_file.readline())
+#for emp in Employee_file.readlines():
+#    print(emp)
+#    #print(Employee_file.readlines()[1])
+#Employee_file.close()
+
+#Writing Files
+
+employee_file = open("Python Practice/sample_info.txt", "w")
+
+employee_file.close()
