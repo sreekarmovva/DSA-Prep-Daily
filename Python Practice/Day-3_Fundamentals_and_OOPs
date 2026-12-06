@@ -65,7 +65,13 @@ except ValueError:
 #Employee_file.close()
 
 #Writing Files
+'''
+employee_file = open("Python Practice/sample_info1.txt", "w")
 
-employee_file = open("Python Practice/sample_info.txt", "w")
+employee_file.write("Kelly - Customer service")
 
 employee_file.close()
+'''
+
+
+

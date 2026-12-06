@@ -1,5 +1,1 @@
-Jim - Salesman
-Bob - Salesman
-Harry - Receptionist
-Marie - Manager
-Sam - Accountant
+Kelly - Customer service
